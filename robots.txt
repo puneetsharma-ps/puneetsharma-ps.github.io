@@ -1,2 +1,2 @@
 User-agent: *
-Disallow: /rajasthan-desert-sunset.svg
+Disallow: /img/
